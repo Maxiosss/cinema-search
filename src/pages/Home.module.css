@@ -1,0 +1,21 @@
+.list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 15px;
+}
+
+.listItem a {
+  display: block;
+  padding: 10px;
+  background-color: #f3f3f3;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.listItem a:hover {
+  background-color: #ffe0b2;
+  transform: scale(1.05);
+}
